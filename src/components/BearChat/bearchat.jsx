@@ -1,7 +1,8 @@
 "use client";
 
-import { useState, useEffect, useRef } from "react";
-import { Panda, Send, Sparkles } from "lucide-react";
+import { useState, useEffect, useRef } from "react"
+import Image from "next/image";
+import { Send, Sparkles } from "lucide-react";
 
 const modes = [
   { value: "professional", label: "Professional" },
