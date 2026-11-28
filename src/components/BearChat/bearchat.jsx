@@ -1,7 +1,8 @@
 "use client";
 
 import { useState, useEffect, useRef } from "react";
-import { Panda, Send, Sparkles } from "lucide-react";
+import Image from "next/image";
+import { Send, Sparkles } from "lucide-react";
 
 const modes = [
   { value: "professional", label: "Professional" },
@@ -135,14 +136,14 @@ export default function BearChat({ setIsAnswering }) {
       >
         {messages.length === 0 && !loading && (
           <div className="flex flex-1 flex-col items-center justify-center text-center">
-            <div
-              className="
-                  mb-3 flex h-11 w-11 items-center justify-center
-                  rounded-2xl
-                bg-amber-500/5
-            "
-            >
-              <Panda className="h-5 w-5 text-amber-400" />
+            <div className="mb-3 flex h-16 w-16 items-center justify-center">
+              <Image
+                src="/BearAI/beariicon.png"
+                alt="BearAI mascot"
+                width={64}
+                height={64}
+                className="object-contain"
+              />
             </div>
 
             <p className="text-sm font-medium text-neutral-300">
@@ -166,14 +167,14 @@ export default function BearChat({ setIsAnswering }) {
               }`}
             >
               {isBear && (
-                <div
-                  className="
-                    flex h-7 w-7 shrink-0 items-center justify-center
-                    rounded-lg border border-amber-500/10
-                    bg-amber-500/5
-                "
-                >
-                  <Panda className="h-3.5 w-3.5 text-amber-400" />
+                <div className="flex h-7 w-7 shrink-0 items-center justify-center">
+                  <Image
+                    src="/BearAI/beariicon.png"
+                    alt="BearAI"
+                    width={28}
+                    height={28}
+                    className="object-contain"
+                  />
                 </div>
               )}
 
@@ -196,14 +197,14 @@ export default function BearChat({ setIsAnswering }) {
 
         {loading && (
           <div className="flex items-end gap-2">
-            <div
-              className="
-                flex h-7 w-7 shrink-0 items-center justify-center
-                rounded-lg border border-amber-500/10
-                bg-amber-500/5
-              "
-            >
-              <Panda className="h-3.5 w-3.5 text-amber-400" />
+            <div className="flex h-7 w-7 shrink-0 items-center justify-center">
+              <Image
+                src="/BearAI/beariicon.png"
+                alt="BearAI"
+                width={28}
+                height={28}
+                className="object-contain animate-pulse"
+              />
             </div>
 
             <div
