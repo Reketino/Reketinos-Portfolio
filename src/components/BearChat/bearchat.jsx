@@ -136,13 +136,7 @@ export default function BearChat({ setIsAnswering }) {
       >
         {messages.length === 0 && !loading && (
           <div className="flex flex-1 flex-col items-center justify-center text-center">
-            <div
-              className="
-                  mb-3 flex h-11 w-11 items-center justify-center
-                  rounded-2xl
-                bg-amber-500/5
-            "
-            >
+            <div className="mb-3 flex h-16 w-16 items-center justify-center">
               <Panda className="h-5 w-5 text-amber-400" />
             </div>
 
