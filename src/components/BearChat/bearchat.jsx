@@ -198,7 +198,13 @@ export default function BearChat({ setIsAnswering }) {
         {loading && (
           <div className="flex items-end gap-2">
             <div className="flex h-7 w-7 shrink-0 items-center justify-center">
-              <Panda className="h-3.5 w-3.5 text-amber-400" />
+              <Image
+              src="/BearAI/beariicon.png"
+              alt="BearAI"
+              width={28}
+              height={28}
+              className="object-contain animate-pulse"
+              />
             </div>
 
             <div
