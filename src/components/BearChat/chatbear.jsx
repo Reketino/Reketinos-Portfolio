@@ -72,6 +72,7 @@ export default function ChatBear() {
         </button>
 
         {open && (
+          <div className="relative">
           <section
             className="
           absolute bottom-full mb-3 
@@ -137,6 +138,7 @@ export default function ChatBear() {
 
             <BearChat setIsAnswering={setIsAnswering} />
           </section>
+          </div>
         )}
       </main>
     </>
