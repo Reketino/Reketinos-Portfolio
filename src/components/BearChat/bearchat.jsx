@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useRef } from "react"
+import { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import { Send, Sparkles } from "lucide-react";
 
@@ -138,11 +138,11 @@ export default function BearChat({ setIsAnswering }) {
           <div className="flex flex-1 flex-col items-center justify-center text-center">
             <div className="mb-3 flex h-16 w-16 items-center justify-center">
               <Image
-              src="/BearAI/beariicon.png"
-              alt="BearAI mascot"
-              width={64}
-              height={64}
-              className="object-contain"
+                src="/BearAI/beariicon.png"
+                alt="BearAI mascot"
+                width={64}
+                height={64}
+                className="object-contain"
               />
             </div>
 
@@ -169,11 +169,11 @@ export default function BearChat({ setIsAnswering }) {
               {isBear && (
                 <div className="flex h-7 w-7 shrink-0 items-center justify-center">
                   <Image
-                  src="/BearAI/beariicon.png"
-                  alt="BearAI"
-                  width={28}
-                  height={28}
-                  className="object-contain"
+                    src="/BearAI/beariicon.png"
+                    alt="BearAI"
+                    width={28}
+                    height={28}
+                    className="object-contain"
                   />
                 </div>
               )}
@@ -199,11 +199,11 @@ export default function BearChat({ setIsAnswering }) {
           <div className="flex items-end gap-2">
             <div className="flex h-7 w-7 shrink-0 items-center justify-center">
               <Image
-              src="/BearAI/beariicon.png"
-              alt="BearAI"
-              width={28}
-              height={28}
-              className="object-contain animate-pulse"
+                src="/BearAI/beariicon.png"
+                alt="BearAI"
+                width={28}
+                height={28}
+                className="object-contain animate-pulse"
               />
             </div>
 
