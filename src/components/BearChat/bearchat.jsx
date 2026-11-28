@@ -197,13 +197,7 @@ export default function BearChat({ setIsAnswering }) {
 
         {loading && (
           <div className="flex items-end gap-2">
-            <div
-              className="
-                flex h-7 w-7 shrink-0 items-center justify-center
-                rounded-lg border border-amber-500/10
-                bg-amber-500/5
-              "
-            >
+            <div className="flex h-7 w-7 shrink-0 items-center justify-center">
               <Panda className="h-3.5 w-3.5 text-amber-400" />
             </div>
 
