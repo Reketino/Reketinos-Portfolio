@@ -53,6 +53,7 @@ export default function BgWindow({ onClose }) {
       "
       role="dialog"
       aria-modal="true"
+      aria-labelledby="backgrounds-title"
     >
       <div
         className="
