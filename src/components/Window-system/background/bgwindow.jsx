@@ -70,6 +70,7 @@ export default function BgWindow({ onClose }) {
         </h2>
 
           <button
+            type="button"
             onClick={onClose}
             aria-label="Close window"
             className="
