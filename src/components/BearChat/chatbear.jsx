@@ -140,7 +140,7 @@ export default function ChatBear() {
             <BearChat setIsAnswering={setIsAnswering} />
 
             <div className="
-               absolute -bottom-3 right-9
+               absolute -bottom-1 right-9 z-30
                h-0 w-0
               border-l-10 border-r-10 border-t-12
               border-l-transparent border-r-transparent
@@ -149,7 +149,7 @@ export default function ChatBear() {
             />
 
             <div className="
-                absolute -bottom-2 right-9
+                absolute bottom-0 right-9 z-30
                 h-0 w-0
                 border-l-[9px] border-r-[9px] border-t-11
                 border-l-transparent border-r-transparent
