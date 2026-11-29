@@ -9,13 +9,17 @@ export default function BgWindow({ onClose }) {
 
   const [images, setImages] = useState([]);
   const [loading, setLoading] = useState(true);
-  
+
   // Collecting backgrounds using API
   useEffect(() => {
     async function load() {
-      const res = await fetch("/api/backgrounds");
-      const data = await res.json();
-      setImages(data.images || []);
+      try {
+        const res = await fetch("/api/backgrounds");
+
+        if (!res.ok) {
+          throw new Error("Failed to fetch backgrounds");
+        }
+      }
     }
     load();
   }, []);
