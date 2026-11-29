@@ -211,6 +211,9 @@ export default function Desktop() {
               hover:text-white
 
               active:scale-95
+              focus-visible:outline-none
+              focus-visible:ring-2
+              focus-visible:ring-amber-400/50
               "
             >
               <X size={18} strokeWidth={1.8} />
