@@ -202,6 +202,7 @@ export default function Desktop() {
               {openApp === "Projects" && "My Projects"}
             </h2>
             <button
+            type="button"
               onClick={() => setOpenApp(null)}
               className="
               text-gray-400 text-xl 
