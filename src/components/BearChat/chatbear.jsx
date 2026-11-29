@@ -37,7 +37,8 @@ export default function ChatBear() {
                 text-black
                 w-20 h-20 rounded-full
                 flex items-center justify-center
-                shadow-lg hover:scale-105 transition group
+                shadow-lg hover:scale-105 
+                transition-transform group
                 ${isAnswering ? "animate-bear-nod" : ""}
                   `}
           aria-label="Open BearAI chat"
