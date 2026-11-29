@@ -4,6 +4,7 @@ import { X } from "lucide-react";
 import { useBackground } from "@/app/providers/bgprovider";
 import BgThumbnail from "./BgThumbnail";
 
+
 export default function BgWindow({ onClose }) {
   const { background, setBackground } = useBackground();
 
@@ -110,7 +111,19 @@ export default function BgWindow({ onClose }) {
         ) : (
           images.map((img) => {
             const isActive = background === img;
-            
+
+            return (
+              <li key={img}>
+                <BgThumbnail
+                  image={img}
+                  active={isActive}
+                  onSelect={() => {
+                    setBackground(img);
+                    onClose();
+                  }}
+                  />
+              </li>
+            );
           })
         )}
       </ul>
