@@ -93,7 +93,7 @@ export default function BgWindow({ onClose }) {
               focus-visible:ring-amber-400/50
             "
           >
-            ✕
+            <X size={18} strokeWidth={1.8} />
           </button>
       </header>
 
