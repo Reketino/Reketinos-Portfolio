@@ -204,6 +204,7 @@ export default function Desktop() {
             <button
             type="button"
               onClick={() => setOpenApp(null)}
+              aria-label="Close window"
               className="
               text-gray-400 text-xl 
               hover:text-gray-100 hover:scale-105 
