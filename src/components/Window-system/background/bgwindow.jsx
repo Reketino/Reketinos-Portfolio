@@ -60,12 +60,11 @@ export default function BgWindow({ onClose }) {
       <header className="relative mb-5 z-10 flex items-center justify-between">
         <h2
           className="
-        absolute 
-        left-1/2 -translate-x-1/2 
-        text-xl text-center 
-        font-semibold 
-        pointer-events-none
-        "
+            absolute left-1/2 -translate-x-1/2 
+            text-xl font-semibold tracking-tight
+          text-white text-center
+            pointer-events-none
+          "
         >
           Backgrounds
         </h2>
