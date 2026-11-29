@@ -107,6 +107,11 @@ export default function BgWindow({ onClose }) {
               <div className="h-3 w-15 rounded-full bg-neutral-800/70 animate-pulse" />
             </li>
           ))
+        ) : (
+          images.map((img) => {
+            const isActive = background === img;
+            
+          })
         )}
       </ul>
     </main>
