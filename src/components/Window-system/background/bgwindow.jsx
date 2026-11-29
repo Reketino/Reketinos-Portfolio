@@ -39,8 +39,12 @@ export default function BgWindow({ onClose }) {
       absolute top-1/2 left-1/2 
       -translate-x-1/2 -translate-y-1/2
      
-      w-[90%] max-w-md rounded-xl
+      w-[90%] max-w-md 
       p-6 z-10
+
+      rounded-2xl
+      bg-neutral-950/85
+      backdrop-blur-xl
      
       border border-white/10
       shadow-[0_4px_18px_rgba(0,0,0,0.45)]
