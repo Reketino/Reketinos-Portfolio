@@ -187,11 +187,7 @@ export default function Desktop() {
           "
           />
 
-          <div className="
-          flex justify-between items-center 
-          mb-4 relative z-10
-          "
-          >
+          <header className="flex items-center justify-between mb-5 relative z-10">
             <h2 className="
             absolute left-1/2 -translate-x-1/2 
             text-xl text-center font-semibold 
@@ -218,7 +214,7 @@ export default function Desktop() {
             >
               <X size={18} strokeWidth={1.8} />
             </button>
-          </div>
+          </header>
 
           {/* Open about folder */}
           {openApp === "About" && (
