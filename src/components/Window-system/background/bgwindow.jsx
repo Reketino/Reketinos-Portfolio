@@ -40,13 +40,13 @@ export default function BgWindow({ onClose }) {
       -translate-x-1/2 -translate-y-1/2
      
       w-[90%] max-w-md rounded-xl
-      text-gray-200 bg-[#1f1f1f]/90
+      p-6 z-10
      
       border border-white/10
       shadow-[0_4px_18px_rgba(0,0,0,0.45)]
     
       transition-transform duration-100 hover:scale[1.01]
-      p-6 z-10
+      
       "
       role="dialog"
       aria-modal="true"
