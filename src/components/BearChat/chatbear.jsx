@@ -85,7 +85,7 @@ export default function ChatBear() {
 
         bg-neutral-950 border border-neutral-800
           rounded-xl shadow-2xl p-4
-          
+
           animate-pop-from-bear
           "
           >
@@ -148,7 +148,7 @@ export default function ChatBear() {
             />
 
             <div className="
-                absolute bottom-0 right-9 z-30
+                absolute -bottom-[11px] right-8 z-10
                 h-0 w-0
                 border-l-[9px] border-r-[9px] border-t-11
                 border-l-transparent border-r-transparent
