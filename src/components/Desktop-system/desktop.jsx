@@ -203,10 +203,14 @@ export default function Desktop() {
                 flex h-9 w-9 items-center justify-center
                 rounded-xl
               text-neutral-400
-                transition-all duration-200
+
+              transition-all duration-200 ease-out
+
+              hover:border-white/10
               hover:bg-white/5
               hover:text-white
-                active:scale-95
+
+              active:scale-95
               "
             >
               <X size={18} strokeWidth={1.8} />
