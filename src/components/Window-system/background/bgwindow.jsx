@@ -69,7 +69,6 @@ export default function BgWindow({ onClose }) {
           Backgrounds
         </h2>
 
-        <nav className="flex gap-2">
           <button
             onClick={onClose}
             aria-label="Close window"
@@ -82,7 +81,6 @@ export default function BgWindow({ onClose }) {
           >
             ✕
           </button>
-        </nav>
       </header>
 
       {/* Thumbnail used here */}
