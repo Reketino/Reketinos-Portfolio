@@ -25,7 +25,7 @@ export default function ChatBear() {
       <main
         className="
           fixed 
-          bottom-4 right-3
+          bottom-12 right-3
           md:bottom-24 md:right-20
       "
       >
@@ -83,7 +83,7 @@ export default function ChatBear() {
 
           w-[min(360px,calc(100vw-24px))]
           md:w-[360px]
-          
+
         bg-neutral-950 border border-neutral-800
           rounded-xl shadow-2xl p-4
 
