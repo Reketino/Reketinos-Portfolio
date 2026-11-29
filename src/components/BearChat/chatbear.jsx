@@ -24,8 +24,9 @@ export default function ChatBear() {
     <>
       <main
         className="
-      fixed bottom-15 right-3
-      md:bottom-24 md:right-20
+          fixed 
+          bottom-4 right-3
+          md:bottom-24 md:right-20
       "
       >
         <ChatBubble show={showBubble && !open} />
@@ -74,7 +75,7 @@ export default function ChatBear() {
         </button>
 
         {open && (
-          <div className="absolute bottom-[88px] right-0 z-30">
+          <div className="absolute bottom-[72px] right-0 z-30 md:bottom-[88px]">
           <section
             className="
           absolute z-10 bottom-full right-0
