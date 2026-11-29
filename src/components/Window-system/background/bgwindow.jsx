@@ -47,10 +47,9 @@ export default function BgWindow({ onClose }) {
       backdrop-blur-xl
      
       border border-white/10
-      shadow-[0_4px_18px_rgba(0,0,0,0.45)]
+      shadow-2xl shadow-black/40
     
       transition-transform duration-100 hover:scale[1.01]
-      
       "
       role="dialog"
       aria-modal="true"
