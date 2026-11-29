@@ -12,7 +12,7 @@ export default function BgWindow({ onClose }) {
 
   // Collecting backgrounds using API
   useEffect(() => {
-    async function load() {
+    async function loadBackgrounds() {
       try {
         const res = await fetch("/api/backgrounds");
 
@@ -28,8 +28,8 @@ export default function BgWindow({ onClose }) {
         setLoading(false);
       }
     }
-    
-    load();
+
+    loadBackgrounds();
   }, []);
 
   return (
