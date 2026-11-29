@@ -99,22 +99,15 @@ export default function BgWindow({ onClose }) {
 
       {/* Thumbnail used here */}
       <ul className="relative grid grid-cols-3 gap-4 z-10">
-        {images.map((img) => {
-          const isActive = background === img;
+        {loading ? (
+          Array.from({ length: 6 }).map((_, index) => (
+            <li key={index} className="flex flex-col items-center gap-2">
+              <div className="h-20 w-20 rounded-xl bg-neutral-800/70 animate-pulse" />
 
-          return (
-            <li key={img}>
-              <BgThumbnail
-                image={img}
-                active={isActive}
-                onSelect={() => {
-                  setBackground(img);
-                  onClose();
-                }}
-              />
+              <div className="h-3 w-15 rounded-full bg-neutral-800/70 animate-pulse" />
             </li>
-          );
-        })}
+          ))
+        )}
       </ul>
     </main>
   );
