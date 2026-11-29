@@ -1,5 +1,6 @@
 "use client";
 import { React, useState } from "react";
+import { X } from "lucide-react";
 import Fullscreen from "../Window-system/fullscreen";
 import Taskbar from "../Taskbar/taskbar";
 import TechStack from "../AboutMe/TechStack/techstack";
@@ -175,7 +176,7 @@ export default function Desktop() {
          border border-white/10
          shadow-2xl shadow-black/40
          text-gray-200
-         
+
          transition-transform duration-100 hover:scale[1.01]
           "
         >
