@@ -206,9 +206,14 @@ export default function Desktop() {
               onClick={() => setOpenApp(null)}
               aria-label="Close window"
               className="
-              text-gray-400 text-xl 
-              hover:text-gray-100 hover:scale-105 
-                z-10 mb-0.5 ml-auto
+                ml-auto
+                flex h-9 w-9 items-center justify-center
+                rounded-xl
+              text-neutral-400
+                transition-all duration-200
+              hover:bg-white/5
+              hover:text-white
+                active:scale-95
               "
             >
               ✕
