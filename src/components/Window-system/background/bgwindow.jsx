@@ -50,7 +50,7 @@ export default function BgWindow({ onClose }) {
         border border-white/10
         shadow-2xl shadow-black/40
     
-        transition-transform duration-100 hover:scale[1.01]
+        transition-transform duration-100 hover:scale-[1.01]
       "
       role="dialog"
       aria-modal="true"
