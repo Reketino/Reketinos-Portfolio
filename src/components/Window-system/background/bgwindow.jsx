@@ -4,7 +4,6 @@ import { X } from "lucide-react";
 import { useBackground } from "@/app/providers/bgprovider";
 import BgThumbnail from "./BgThumbnail";
 
-
 export default function BgWindow({ onClose }) {
   const { background, setBackground } = useBackground();
 
@@ -71,11 +70,11 @@ export default function BgWindow({ onClose }) {
           Backgrounds
         </h2>
 
-          <button
-            type="button"
-            onClick={onClose}
-            aria-label="Close background window"
-            className="
+        <button
+          type="button"
+          onClick={onClose}
+          aria-label="Close background window"
+          className="
               ml-auto
               flex h-9 w-9
 
@@ -94,39 +93,37 @@ export default function BgWindow({ onClose }) {
               focus-visible:ring-2
               focus-visible:ring-amber-400/50
             "
-          >
-            <X size={18} strokeWidth={1.8} />
-          </button>
+        >
+          <X size={18} strokeWidth={1.8} />
+        </button>
       </header>
 
       {/* Thumbnail used here */}
       <ul className="relative grid grid-cols-3 gap-4 z-10">
-        {loading ? (
-          Array.from({ length: 6 }).map((_, index) => (
-            <li key={index} className="flex flex-col items-center gap-2">
-              <div className="h-20 w-20 rounded-xl bg-neutral-800/70 animate-pulse" />
+        {loading
+          ? Array.from({ length: 6 }).map((_, index) => (
+              <li key={index} className="flex flex-col items-center gap-2">
+                <div className="h-20 w-20 rounded-xl bg-neutral-800/70 animate-pulse" />
 
-              <div className="h-3 w-15 rounded-full bg-neutral-800/70 animate-pulse" />
-            </li>
-          ))
-        ) : (
-          images.map((img) => {
-            const isActive = background === img;
-
-            return (
-              <li key={img}>
-                <BgThumbnail
-                  image={img}
-                  active={isActive}
-                  onSelect={() => {
-                    setBackground(img);
-                    onClose();
-                  }}
-                  />
+                <div className="h-3 w-15 rounded-full bg-neutral-800/70 animate-pulse" />
               </li>
-            );
-          })
-        )}
+            ))
+          : images.map((img) => {
+              const isActive = background === img;
+
+              return (
+                <li key={img}>
+                  <BgThumbnail
+                    image={img}
+                    active={isActive}
+                    onSelect={() => {
+                      setBackground(img);
+                      onClose();
+                    }}
+                  />
+                </li>
+              );
+            })}
       </ul>
     </main>
   );
