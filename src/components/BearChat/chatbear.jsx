@@ -74,7 +74,7 @@ export default function ChatBear() {
         </button>
 
         {open && (
-          <div className="relative">
+          <div className="absolute bottom-[72px] right-0 z-30">
           <section
             className="
           absolute z-10 bottom-full right-0
