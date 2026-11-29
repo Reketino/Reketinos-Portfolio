@@ -72,7 +72,7 @@ export default function BgWindow({ onClose }) {
           <button
             type="button"
             onClick={onClose}
-            aria-label="Close window"
+            aria-label="Close background window"
             className="
             text-xl text-gray-400 
             hover:text-gray-100 
