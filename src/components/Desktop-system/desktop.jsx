@@ -216,7 +216,7 @@ export default function Desktop() {
                 active:scale-95
               "
             >
-              ✕
+              <X size={18} strokeWidth={1.8} />
             </button>
           </div>
 
