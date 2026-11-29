@@ -58,7 +58,7 @@ export default function BgWindow({ onClose }) {
       <div
         className="
       absolute inset-0 
-      bg-black/30 rounded-xl 
+    bg-black/30 rounded-2xl 
       pointer-events-none
       "
       />
