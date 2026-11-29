@@ -190,8 +190,10 @@ export default function Desktop() {
           <header className="flex items-center justify-between mb-5 relative z-10">
             <h2 className="
             absolute left-1/2 -translate-x-1/2 
-            text-xl text-center font-semibold 
-            pointer-events-none mb-0.5
+            whitespace-nowrap
+            text-lg font-semibold
+            tracking-wide
+            text-white
             "
             >
               {openApp === "About" && "About Me"}
