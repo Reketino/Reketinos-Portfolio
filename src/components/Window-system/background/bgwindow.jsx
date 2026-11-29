@@ -36,20 +36,20 @@ export default function BgWindow({ onClose }) {
     // Styling for main section
     <main
       className="
-      absolute top-1/2 left-1/2 
-      -translate-x-1/2 -translate-y-1/2
+        absolute top-1/2 left-1/2 
+        -translate-x-1/2 -translate-y-1/2
      
-      w-[90%] max-w-md 
-      p-6 z-10
+        w-[90%] max-w-md 
+        p-6 z-10
 
-      rounded-2xl
+        rounded-2xl
       bg-neutral-950/85
-      backdrop-blur-xl
+        backdrop-blur-xl
      
-      border border-white/10
-      shadow-2xl shadow-black/40
+        border border-white/10
+        shadow-2xl shadow-black/40
     
-      transition-transform duration-100 hover:scale[1.01]
+        transition-transform duration-100 hover:scale[1.01]
       "
       role="dialog"
       aria-modal="true"
