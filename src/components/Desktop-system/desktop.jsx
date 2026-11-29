@@ -1,5 +1,6 @@
 "use client";
 import { React, useState } from "react";
+import { X } from "lucide-react";
 import Fullscreen from "../Window-system/fullscreen";
 import Taskbar from "../Taskbar/taskbar";
 import TechStack from "../AboutMe/TechStack/techstack";
@@ -164,46 +165,60 @@ export default function Desktop() {
           className="
           absolute top-1/2 left-1/2 
           -translate-x-1/2 -translate-y-1/2
-          w-[90%] max-w-md p-6 z-10 rounded-xl
-         bg-[#1f1f1f]/85
+
+          w-[90%] max-w-md 
+          p-6 z-10 
+          
+          rounded-2xl
+         bg-neutral-950/85
+         backdrop-blur-xl
+
          border border-white/10
-         shadow-[0_4px_18px_rgba(0,0,0,0.45)]
+         shadow-2xl shadow-black/40
          text-gray-200
+
          transition-transform duration-100 hover:scale[1.01]
           "
         >
-          <div
-            className="
-            absolute inset-0 rounded-xl 
-            pointer-events-none
-          "
-          />
+          <div className="absolute inset-0 rounded-xl pointer-events-none" />
 
-          <div className="
-          flex justify-between items-center 
-          mb-4 relative z-10
-          "
-          >
+          <header className="flex items-center justify-between mb-5 relative z-10">
             <h2 className="
             absolute left-1/2 -translate-x-1/2 
-            text-xl text-center font-semibold 
-            pointer-events-none mb-0.5
+            whitespace-nowrap
+            text-lg font-semibold
+            tracking-wide
+            text-white
             "
             >
               {openApp === "About" && "About Me"}
               {openApp === "Projects" && "My Projects"}
             </h2>
             <button
+            type="button"
               onClick={() => setOpenApp(null)}
+              aria-label="Close window"
               className="
-              text-gray-400 text-xl 
-              hover:text-gray-100 hover:scale-105 
-                z-10 mb-0.5 ml-auto
+                ml-auto
+                flex h-9 w-9 items-center justify-center
+                rounded-xl
+              text-neutral-400
+
+              transition-all duration-200 ease-out
+
+              hover:border-white/10
+              hover:bg-white/5
+              hover:text-white
+
+              active:scale-95
+              focus-visible:outline-none
+              focus-visible:ring-2
+              focus-visible:ring-amber-400/50
               "
             >
-              ✕
+              <X size={18} strokeWidth={1.8} />
             </button>
-          </div>
+          </header>
 
           {/* Open about folder */}
           {openApp === "About" && (
