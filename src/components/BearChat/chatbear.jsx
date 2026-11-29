@@ -150,7 +150,7 @@ export default function ChatBear() {
             <div className="
                 absolute -bottom-2 right-9
                 h-0 w-0
-                border-l-[9px] border-r-[9px] border-t-[11px]
+                border-l-[9px] border-r-[9px] border-t-11
                 border-l-transparent border-r-transparent
               border-t-neutral-950
             "
