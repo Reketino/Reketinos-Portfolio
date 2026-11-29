@@ -22,7 +22,9 @@ export default function BgWindow({ onClose }) {
 
         const data = await res.json();
         setImages(data.images || []);
-      } 
+      } catch (error) {
+        console.error("Failed to load backgrounds:", error);
+      }
     }
     load();
   }, []);
