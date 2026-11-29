@@ -6,8 +6,10 @@ import BgThumbnail from "./BgThumbnail";
 
 export default function BgWindow({ onClose }) {
   const { background, setBackground } = useBackground();
-  const [images, setImages] = useState([]);
 
+  const [images, setImages] = useState([]);
+  const [loading, setLoading] = useState(true);
+  
   // Collecting backgrounds using API
   useEffect(() => {
     async function load() {
