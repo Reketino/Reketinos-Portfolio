@@ -137,6 +137,11 @@ export default function ChatBear() {
             </header>
 
             <BearChat setIsAnswering={setIsAnswering} />
+
+            <div className="
+            
+            "
+            />
           </section>
           </div>
         )}
