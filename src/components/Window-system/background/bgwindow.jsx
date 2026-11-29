@@ -78,7 +78,7 @@ export default function BgWindow({ onClose }) {
               ml-auto
               flex h-9 w-9
 
-              items-center justify-cente
+              items-center justify-center
               rounded-xl
               border border-transparent
             text-neutral-400
