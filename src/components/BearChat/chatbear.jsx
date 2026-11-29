@@ -33,6 +33,7 @@ export default function ChatBear() {
         <button
           onClick={() => setOpen(!open)}
           className={`
+            relative z-20
                 text-black
                 w-20 h-20 rounded-full
                 flex items-center justify-center
