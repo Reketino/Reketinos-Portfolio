@@ -164,11 +164,18 @@ export default function Desktop() {
           className="
           absolute top-1/2 left-1/2 
           -translate-x-1/2 -translate-y-1/2
-          w-[90%] max-w-md p-6 z-10 rounded-xl
-         bg-[#1f1f1f]/85
+
+          w-[90%] max-w-md 
+          p-6 z-10 
+          
+          rounded-2xl
+         bg-neutral-950/85
+         backdrop-blur-xl
+
          border border-white/10
-         shadow-[0_4px_18px_rgba(0,0,0,0.45)]
+         shadow-2xl shadow-black/40
          text-gray-200
+         
          transition-transform duration-100 hover:scale[1.01]
           "
         >
