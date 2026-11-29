@@ -19,7 +19,10 @@ export default function BgWindow({ onClose }) {
         if (!res.ok) {
           throw new Error("Failed to fetch backgrounds");
         }
-      }
+
+        const data = await res.json();
+        setImages(data.images || []);
+      } 
     }
     load();
   }, []);
