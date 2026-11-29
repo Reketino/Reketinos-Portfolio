@@ -76,7 +76,7 @@ export default function ChatBear() {
           <div className="relative">
           <section
             className="
-          absolute bottom-full mb-24
+          absolute z-10 bottom-full mb-24
           right-20 translate-x-1/4
 
           md:right-0 md:translate-x-0
