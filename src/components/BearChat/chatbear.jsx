@@ -76,8 +76,8 @@ export default function ChatBear() {
 
         {open && (
           <div className="absolute bottom-[72px] right-0 z-30 md:bottom-[88px]">
-          <section
-            className="
+            <section
+              className="
           absolute z-10 bottom-full right-0
           mb-3 
 
@@ -89,42 +89,42 @@ export default function ChatBear() {
 
           animate-pop-from-bear
           "
-          >
-            <header className="mb-4 flex items-center justify-between border-b border-neutral-800/80 pb-3">
-              <div className="flex items-center gap-3">
-                <div
-                  className="
+            >
+              <header className="mb-4 flex items-center justify-between border-b border-neutral-800/80 pb-3">
+                <div className="flex items-center gap-3">
+                  <div
+                    className="
                       relative flex h-9 w-9 items-center justify-center
                       rounded-xl border border-amber-500/20
                     bg-neutral-900
                       shadow-lg shadow-amber-500/5
                     "
-                >
-                  <Image
-                    src="/BearAI/beariicon.png"
-                    alt="BearAI"
-                    width={28}
-                    height={28}
-                    className="object-contain"
-                  />
+                  >
+                    <Image
+                      src="/BearAI/beariicon.png"
+                      alt="BearAI"
+                      width={28}
+                      height={28}
+                      className="object-contain"
+                    />
 
-                  <span className="absolute -bottom-1 -right-1 h-2.5 w-2.5 rounded-full border-2 border-neutral-950 bg-green-500" />
+                    <span className="absolute -bottom-1 -right-1 h-2.5 w-2.5 rounded-full border-2 border-neutral-950 bg-green-500" />
+                  </div>
+
+                  <div>
+                    <h3 className="text-sm font-semibold tracking-wide text-neutral-100">
+                      BearAI
+                    </h3>
+
+                    <p className="mt-0.5 text-xs text-neutral-500">
+                      Your AI assistant
+                    </p>
+                  </div>
                 </div>
-
-                <div>
-                  <h3 className="text-sm font-semibold tracking-wide text-neutral-100">
-                    BearAI
-                  </h3>
-
-                  <p className="mt-0.5 text-xs text-neutral-500">
-                    Your AI assistant
-                  </p>
-                </div>
-              </div>
-              <button
-                onClick={() => setOpen(false)}
-                aria-label="Close BearAi"
-                className="
+                <button
+                  onClick={() => setOpen(false)}
+                  aria-label="Close BearAi"
+                  className="
                   flex h-8 w-8 items-center justify-center
                   rounded-lg
                 text-neutral-400
@@ -132,31 +132,33 @@ export default function ChatBear() {
                 hover:bg-neutral-800
                 hover:text-white
                   active:scale-95"
-              >
-                <X size={18} strokeWidth={2} />
-              </button>
-            </header>
+                >
+                  <X size={18} strokeWidth={2} />
+                </button>
+              </header>
 
-            <BearChat setIsAnswering={setIsAnswering} />
+              <BearChat setIsAnswering={setIsAnswering} />
 
-            <div className="
+              <div
+                className="
                absolute -bottom-3 right-9 z-30
                h-0 w-0
               border-l-10 border-r-10 border-t-12
               border-l-transparent border-r-transparent
             border-t-neutral-800
             "
-            />
+              />
 
-            <div className="
+              <div
+                className="
                 absolute -bottom-[13px] right-[33px] z-10
                 h-0 w-0
                 border-l-9 border-r-9 border-t-11
                 border-l-transparent border-r-transparent
               border-t-neutral-950
             "
-            />
-          </section>
+              />
+            </section>
           </div>
         )}
       </main>
