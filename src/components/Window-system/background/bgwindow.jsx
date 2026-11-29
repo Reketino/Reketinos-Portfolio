@@ -55,13 +55,7 @@ export default function BgWindow({ onClose }) {
       aria-modal="true"
       aria-labelledby="backgrounds-title"
     >
-      <div
-        className="
-      absolute inset-0 
-    bg-black/30 rounded-2xl 
-      pointer-events-none
-      "
-      />
+      <div className="absolute inset-0 bg-black/30 rounded-2xl pointer-events-none" />
 
       <header
         className="
