@@ -85,6 +85,7 @@ export default function ChatBear() {
 
         bg-neutral-950 border border-neutral-800
           rounded-xl shadow-2xl p-4
+          
           animate-pop-from-bear
           "
           >
