@@ -65,10 +65,10 @@ export default function BgWindow({ onClose }) {
 
       <header
         className="
-      relative flex 
-      mb-5 z-10
-      items-center justify-between 
-      "
+          relative flex 
+          mb-5 z-10
+          items-center justify-between 
+        "
       >
         <span className="opacity-0 pointer-events-none"></span>
 
