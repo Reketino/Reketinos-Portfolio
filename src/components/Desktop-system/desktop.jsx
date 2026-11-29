@@ -180,12 +180,7 @@ export default function Desktop() {
          transition-transform duration-100 hover:scale[1.01]
           "
         >
-          <div
-            className="
-            absolute inset-0 rounded-xl 
-            pointer-events-none
-          "
-          />
+          <div className="absolute inset-0 rounded-xl pointer-events-none" />
 
           <header className="flex items-center justify-between mb-5 relative z-10">
             <h2 className="
