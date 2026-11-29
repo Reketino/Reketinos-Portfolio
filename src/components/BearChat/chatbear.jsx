@@ -81,9 +81,9 @@ export default function ChatBear() {
           absolute z-10 bottom-full right-0
           mb-3 
 
-          w-[300px] md:w-[360px] 
-          max-w-[95vw]
-
+          w-[min(360px,calc(100vw-24px))]
+          md:w-[360px]
+          
         bg-neutral-950 border border-neutral-800
           rounded-xl shadow-2xl p-4
 
