@@ -57,13 +57,7 @@ export default function BgWindow({ onClose }) {
     >
       <div className="absolute inset-0 bg-black/30 rounded-2xl pointer-events-none" />
 
-      <header
-        className="
-          relative flex 
-          mb-5 z-10
-          items-center justify-between 
-        "
-      >
+      <header className="relative flex mb-5 z-10 items-center justify-between">
         <span className="opacity-0 pointer-events-none"></span>
 
         <h2
