@@ -24,8 +24,11 @@ export default function BgWindow({ onClose }) {
         setImages(data.images || []);
       } catch (error) {
         console.error("Failed to load backgrounds:", error);
+      } finally {
+        setLoading(false);
       }
     }
+    
     load();
   }, []);
 
