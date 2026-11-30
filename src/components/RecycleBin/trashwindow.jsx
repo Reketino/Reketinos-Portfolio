@@ -111,7 +111,7 @@ export default function TrashWindow({ onClose, onOpenFile }) {
           alt="Broken File"
           width={32}
           height={32}
-          className="w-8 h-8"
+          className="h-8 w-8 shrink-0 object-contain"
         />
         <span className="text-sm">system32_critical_error.log</span>
       </button>
