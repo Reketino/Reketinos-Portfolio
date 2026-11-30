@@ -23,7 +23,7 @@ export default function TrashWindow({ onClose, onOpenFile }) {
         border border-white/10
         shadow-2xl shadow-black/40
       "
-      role="diaolg"
+      role="dialog"
       aria-modal="true"
       aria-labelledby="trash-window-title"
     >
