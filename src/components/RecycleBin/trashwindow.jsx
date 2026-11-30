@@ -22,7 +22,10 @@ export default function TrashWindow({ onClose, onOpenFile }) {
 
         border border-white/10
         shadow-2xl shadow-black/40
-    "
+      "
+      role="diaolg"
+      aria-modal="true"
+      aria-labelledby="trash-window-title"
     >
       <header className=" flex justify-between items-center mb-4">
         <h2 className="text-lg font-bold"> Recycle Bin</h2>
