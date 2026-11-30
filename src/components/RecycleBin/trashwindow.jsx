@@ -8,13 +8,21 @@ export default function TrashWindow({ onClose, onOpenFile }) {
   const { handleClick } = useTrashWindow({ onOpenFile });
 
   return (
-    <main
+    <section
       className="
     fixed top-1/2 left-1/2
     -translate-x-1/2 -translate-y-1/2
-    w-80 bg-black/70 backdrop-blur-xl
-    border border-white/10 rounded-xl
-    shadow-2xl p-4 z-9999"
+
+        w-[90%] max-w-sm
+        p-5 z-9999
+
+        rounded-2xl
+        bg-neutral-950/85
+        backdrop-blur-xl
+
+        border border-white/10
+        shadow-2xl shadow-black/40
+    "
     >
       <header className=" flex justify-between items-center mb-4">
         <h2 className="text-lg font-bold"> Recycle Bin</h2>
@@ -37,6 +45,6 @@ export default function TrashWindow({ onClose, onOpenFile }) {
         />
         <span className="text-sm">system32_critical_error.log</span>
       </button>
-    </main>
+    </section>
   );
 }
