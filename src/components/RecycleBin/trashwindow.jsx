@@ -70,7 +70,7 @@ export default function TrashWindow({ onClose, onOpenFile }) {
             focus-visible:outline-none
             focus-visible:ring-2
             focus-visible:ring-amber-400/50
-        "
+          " 
         >
           <FaTimes className="text-white hover:text-red-500 transition" />
         </button>
