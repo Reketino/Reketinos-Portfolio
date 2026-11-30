@@ -10,8 +10,8 @@ export default function TrashWindow({ onClose, onOpenFile }) {
   return (
     <section
       className="
-    fixed top-1/2 left-1/2
-    -translate-x-1/2 -translate-y-1/2
+        fixed top-1/2 left-1/2
+        -translate-x-1/2 -translate-y-1/2
 
         w-[90%] max-w-sm
         p-5 z-9999
