@@ -30,9 +30,9 @@ export default function TrashWindow({ onClose, onOpenFile }) {
       <div className="absolute inset-0 rounded-2xl bg-black/20 pointer-events-none" />
 
       <header className="realative z-10 flex items-center justify-between mb-4">
-        <h2 
-        id="trash-window-title"
-        className="            
+        <h2
+          id="trash-window-title"
+          className="            
             absolute left-1/2
             -translate-x-1/2
 
@@ -42,15 +42,15 @@ export default function TrashWindow({ onClose, onOpenFile }) {
 
             pointer-events-none
           "
-          > 
+        >
           Recycle Bin
-          </h2>
+        </h2>
 
-        <button 
-        type="button"
-        onClick={onClose}
-        aria-label="Close Recycle Bin"
-        className="
+        <button
+          type="button"
+          onClick={onClose}
+          aria-label="Close Recycle Bin"
+          className="
             ml-auto
             flex h-9 w-9
             items-center justify-center
@@ -70,19 +70,18 @@ export default function TrashWindow({ onClose, onOpenFile }) {
             focus-visible:outline-none
             focus-visible:ring-2
             focus-visible:ring-amber-400/50
-          " 
+          "
         >
           <X size={18} strokeWidth={1.8} />
         </button>
       </header>
 
-
       <ul className="relative z-10">
         <li>
-      <button
-        type="button"
-        onClick={handleClick}
-        className="
+          <button
+            type="button"
+            onClick={handleClick}
+            className="
             flex w-full
             items-center gap-3
             text-left
@@ -105,19 +104,19 @@ export default function TrashWindow({ onClose, onOpenFile }) {
             focus-visible:ring-2
             focus-visible:ring-amber-400/50
         "
-      >
-        <Image
-          src="/icons/brokenfile.png"
-          alt="Broken File"
-          width={32}
-          height={32}
-          className="h-8 w-8 shrink-0 object-contain"
-        />
-        <span className="text-sm font-medium">
-          system32_critical_error.log
-        </span>
-      </button>
-      </li>
+          >
+            <Image
+              src="/icons/brokenfile.png"
+              alt="Broken File"
+              width={32}
+              height={32}
+              className="h-8 w-8 shrink-0 object-contain"
+            />
+            <span className="text-sm font-medium">
+              system32_critical_error.log
+            </span>
+          </button>
+        </li>
       </ul>
     </section>
   );
