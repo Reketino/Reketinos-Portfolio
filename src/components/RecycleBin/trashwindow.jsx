@@ -113,7 +113,9 @@ export default function TrashWindow({ onClose, onOpenFile }) {
           height={32}
           className="h-8 w-8 shrink-0 object-contain"
         />
-        <span className="text-sm font-medium">system32_critical_error.log</span>
+        <span className="text-sm font-medium">
+          system32_critical_error.log
+        </span>
       </button>
       </li>
       </ul>
