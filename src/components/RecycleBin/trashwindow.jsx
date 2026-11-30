@@ -29,7 +29,7 @@ export default function TrashWindow({ onClose, onOpenFile }) {
     >
       <div className="absolute inset-0 rounded-2xl bg-black/20 pointer-events-none" />
 
-      <header className="realative z-10 flex items-center justify-between mb-4">
+      <header className="relative z-10 flex items-center justify-between mb-4">
         <h2
           id="trash-window-title"
           className="            
