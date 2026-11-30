@@ -30,7 +30,21 @@ export default function TrashWindow({ onClose, onOpenFile }) {
       <div className="absolute inset-0 rounded-2xl bg-black/20 pointer-events-none" />
 
       <header className="realative z-10 flex items-center justify-between mb-4">
-        <h2 className="text-lg font-bold"> Recycle Bin</h2>
+        <h2 
+        id="trash-window-title"
+        className="            
+            absolute left-1/2
+            -translate-x-1/2
+
+            text-lg font-semibold
+            tracking-tight
+            text-white
+
+            pointer-events-none
+          "
+          > 
+          Recycle Bin
+          </h2>
         <button onClick={onClose}>
           <FaTimes className="text-white hover:text-red-500 transition" />
         </button>
