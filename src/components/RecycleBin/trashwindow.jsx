@@ -48,7 +48,30 @@ export default function TrashWindow({ onClose, onOpenFile }) {
 
         <button 
         type="button"
-        onClick={onClose}>
+        onClick={onClose}
+        aria-label="Close Recycle Bin"
+        className="
+            ml-auto
+            flex h-9 w-9
+            items-center justify-center
+
+            rounded-xl
+            border border-transparent
+            text-neutral-400
+
+            transition-all duration-200 ease-out
+
+            hover:border-white/10
+            hover:bg-white/5
+            hover:text-white
+
+            active:scale-95
+
+            focus-visible:outline-none
+            focus-visible:ring-2
+            focus-visible:ring-amber-400/50
+        "
+        >
           <FaTimes className="text-white hover:text-red-500 transition" />
         </button>
       </header>
