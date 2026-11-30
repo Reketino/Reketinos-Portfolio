@@ -45,7 +45,10 @@ export default function TrashWindow({ onClose, onOpenFile }) {
           > 
           Recycle Bin
           </h2>
-        <button onClick={onClose}>
+
+        <button 
+        type="button"
+        onClick={onClose}>
           <FaTimes className="text-white hover:text-red-500 transition" />
         </button>
       </header>
