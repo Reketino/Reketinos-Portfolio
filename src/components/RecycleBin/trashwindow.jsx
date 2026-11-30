@@ -80,6 +80,7 @@ export default function TrashWindow({ onClose, onOpenFile }) {
       <ul className="relative z-10">
         <li>
       <button
+        type="button"
         onClick={handleClick}
         className="
       flex items-center gap-3 w-full text-left
