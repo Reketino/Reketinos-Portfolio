@@ -2,7 +2,6 @@
 
 import { X } from "lucide-react";
 import { FaTimes } from "react-icons/fa";
-import React from "react";
 import { useTrashWindow } from "./useTrashWindow";
 
 export default function TrashWindow({ onClose, onOpenFile }) {
