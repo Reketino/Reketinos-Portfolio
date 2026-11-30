@@ -83,9 +83,28 @@ export default function TrashWindow({ onClose, onOpenFile }) {
         type="button"
         onClick={handleClick}
         className="
-      flex items-center gap-3 w-full text-left
-      hover:bg-white/10 transition p-2 rounded-lg
-      "
+            flex w-full
+            items-center gap-3
+            text-left
+
+            rounded-xl
+            border border-transparent
+            p-3
+
+          text-neutral-200
+
+            transition-all duration-200
+
+          hover:border-white/5
+          hover:bg-white/5
+          hover:text-white
+
+            active:scale-[0.98]
+
+            focus-visible:outline-none
+            focus-visible:ring-2
+            focus-visible:ring-amber-400/50
+        "
       >
         <img
           src="/icons/brokenfile.png"
