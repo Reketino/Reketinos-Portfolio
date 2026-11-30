@@ -27,6 +27,8 @@ export default function TrashWindow({ onClose, onOpenFile }) {
       aria-modal="true"
       aria-labelledby="trash-window-title"
     >
+      <div className="absolute inset-0 rounded-2xl bg-black/20 pointer-events-none" />
+      
       <header className=" flex justify-between items-center mb-4">
         <h2 className="text-lg font-bold"> Recycle Bin</h2>
         <button onClick={onClose}>
