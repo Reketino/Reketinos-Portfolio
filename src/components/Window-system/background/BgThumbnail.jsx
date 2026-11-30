@@ -3,8 +3,10 @@
 export default function BgThumbnail({ image, active, onSelect }) {
   return (
     <button
+    type="button"
       disabled={active}
       onClick={onSelect}
+      
       className={`
               flex flex-col 
               items-center  
