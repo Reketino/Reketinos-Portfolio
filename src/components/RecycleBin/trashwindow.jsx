@@ -76,6 +76,8 @@ export default function TrashWindow({ onClose, onOpenFile }) {
         </button>
       </header>
 
+
+      <ul className="relative z-10">
       <button
         onClick={handleClick}
         className="
@@ -90,6 +92,7 @@ export default function TrashWindow({ onClose, onOpenFile }) {
         />
         <span className="text-sm">system32_critical_error.log</span>
       </button>
+      </ul>
     </section>
   );
 }
