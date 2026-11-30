@@ -106,7 +106,7 @@ export default function TrashWindow({ onClose, onOpenFile }) {
             focus-visible:ring-amber-400/50
         "
       >
-        <img
+        <Image
           src="/icons/brokenfile.png"
           className="w-8 h-8"
           alt="Broken File"
