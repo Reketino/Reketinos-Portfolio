@@ -69,19 +69,18 @@ export default function BgThumbnail({ image, active, onSelect }) {
                           group-hover:opacity-30
                     "
                     />
-          </div>
+          
         
 
         {active && (
-          <span
-            className="
-                  absolute top-1 right-1
-                  text-green-300 text-sm
-                  "
-          >
-            ✓
-          </span>
-        )}
+          <div className="
+                absolute inset-0
+                bg-green-400/5
+                pointer-events-none
+              "
+              /> 
+            )}
+          </div>
 
         <figcaption
           className="
