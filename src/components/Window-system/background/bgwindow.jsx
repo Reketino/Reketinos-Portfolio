@@ -100,7 +100,7 @@ export default function BgWindow({ onClose }) {
         {loading
           ? Array.from({ length: 6 }).map((_, index) => (
               <li key={index} className="flex flex-col items-center gap-2">
-                <div className="h-20 w-20 rounded-xl bg-neutral-800/70 animate-pulse" />
+                <div className="h-24 w-24 rounded-xl bg-neutral-800/70 animate-pulse" />
 
                 <div className="h-3 w-15 rounded-full bg-neutral-800/70 animate-pulse" />
               </li>
