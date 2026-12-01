@@ -59,6 +59,16 @@ export default function BgThumbnail({ image, active, onSelect }) {
                       "
                       style={{ backgroundImage: `url(${image})` }}
                     />
+
+                    <div className="
+                          absolute inset-0
+                          bg-linear-to-t
+                          from-black/30 via-transparent to-black/10
+                          opacity-60
+                          transition-opacity duration-300
+                          group-hover:opacity-30
+                    "
+                    />
           </div>
         
 
