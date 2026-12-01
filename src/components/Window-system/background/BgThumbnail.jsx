@@ -3,7 +3,7 @@
 export default function BgThumbnail({ image, active, onSelect }) {
   return (
     <button
-    type="button"
+      type="button"
       disabled={active}
       onClick={onSelect}
       aria-label={`Select bacground ${filename}`}
@@ -12,11 +12,9 @@ export default function BgThumbnail({ image, active, onSelect }) {
         flex flex-col items-center  
         transition-all duration-300 ease-out
         ${
-          active 
-          ? 
-          "cursor-default" 
-          : "cursor-pointer hover:-translate-y-1 active:scale-[0.97]"
-        
+          active
+            ? "cursor-default"
+            : "cursor-pointer hover:-translate-y-1 active:scale-[0.97]"
         }
 
         focus-visible:outline-none
@@ -48,19 +46,21 @@ export default function BgThumbnail({ image, active, onSelect }) {
                 group-hover:shadow-xl
                 group-hover:shadow-black/40
                 `
-                }
+            }
                 `}
-                >
-                <div className="
+        >
+          <div
+            className="
                       absolute inset-0
                       bg-cover bg-center
                       transition-transform duration-500 ease-out
                       group-hover:scale-110
                       "
-                      style={{ backgroundImage: `url(${image})` }}
-                    />
+            style={{ backgroundImage: `url(${image})` }}
+          />
 
-                    <div className="
+          <div
+            className="
                           absolute inset-0
                           bg-linear-to-t
                           from-black/30 via-transparent to-black/10
@@ -68,21 +68,21 @@ export default function BgThumbnail({ image, active, onSelect }) {
                           transition-opacity duration-300
                           group-hover:opacity-30
                     "
-                    />
-          
-        
+          />
 
-        {active && (
-          <div className="
+          {active && (
+            <div
+              className="
                 absolute inset-0
                 bg-green-400/5
                 pointer-events-none
               "
-              /> 
-            )}
-          </div>
+            />
+          )}
+        </div>
 
-          <figcaption className={`
+        <figcaption
+          className={`
             max-w-20
             text-center
             text-[11px]
@@ -90,15 +90,16 @@ export default function BgThumbnail({ image, active, onSelect }) {
             font-medium
             truncate
             transition-colors duration-200
-            ${active
-              ? "text-green-300"
-              : "text-neutral-400 group-hover:text-neutral-100"
+            ${
+              active
+                ? "text-green-300"
+                : "text-neutral-400 group-hover:text-neutral-100"
             }
           `}
           title={filename}
-          >
-            {filename}
-          </figcaption>
+        >
+          {filename}
+        </figcaption>
       </figure>
     </button>
   );
