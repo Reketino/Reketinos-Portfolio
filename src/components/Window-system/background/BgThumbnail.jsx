@@ -8,11 +8,11 @@ export default function BgThumbnail({ image, active, onSelect }) {
       onClick={onSelect}
       aria-label={`Select bacground ${filename}`}
       className={`
-              flex flex-col 
-              items-center  
-              transition
-              ${active ? "opacity-80 cursor-default" : "hover:scale-105"}
-              `}
+        group
+        flex flex-col items-center  
+        transition-all duration-300 ease-out
+        ${active ? "opacity-80 cursor-default" : "hover:scale-105"}
+        `}
     >
       <figure
         className="
