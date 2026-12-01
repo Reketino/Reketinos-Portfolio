@@ -11,7 +11,13 @@ export default function BgThumbnail({ image, active, onSelect }) {
         group
         flex flex-col items-center  
         transition-all duration-300 ease-out
-        ${active ? "opacity-80 cursor-default" : "hover:scale-105"}
+        ${
+          active 
+          ? 
+          "cursor-default" 
+          : "cursor-pointer hover:-translate-y-1 active:scale-[0.97]"
+        
+        }
         `}
     >
       <figure
