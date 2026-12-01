@@ -10,7 +10,6 @@ export default function BgWindow({ onClose }) {
   const [images, setImages] = useState([]);
   const [loading, setLoading] = useState(true);
 
-  // Collecting backgrounds using API
   useEffect(() => {
     async function loadBackgrounds() {
       try {
@@ -33,14 +32,13 @@ export default function BgWindow({ onClose }) {
   }, []);
 
   return (
-    // Styling for main section
     <main
       className="
         absolute top-1/2 left-1/2 
         -translate-x-1/2 -translate-y-1/2
      
         w-[90%] max-w-md 
-        p-6 z-10
+        p-7 z-10
 
         rounded-2xl
       bg-neutral-950/85
@@ -57,7 +55,7 @@ export default function BgWindow({ onClose }) {
     >
       <div className="absolute inset-0 bg-black/30 rounded-2xl pointer-events-none" />
 
-      <header className="relative mb-5 z-10 flex items-center justify-between">
+      <header className="relative mb-7 z-10 flex items-center justify-between">
         <h2
           id="backgrounds-title"
           className="
@@ -98,14 +96,13 @@ export default function BgWindow({ onClose }) {
         </button>
       </header>
 
-      {/* Thumbnail used here */}
-      <ul className="relative grid grid-cols-3 gap-4 z-10">
+      <ul className="relative grid grid-cols-3 gap-x-6 gap-y-6 z-10">
         {loading
           ? Array.from({ length: 6 }).map((_, index) => (
               <li key={index} className="flex flex-col items-center gap-2">
-                <div className="h-20 w-20 rounded-xl bg-neutral-800/70 animate-pulse" />
+                <div className="h-24 w-24 rounded-xl bg-neutral-800/70 animate-pulse" />
 
-                <div className="h-3 w-15 rounded-full bg-neutral-800/70 animate-pulse" />
+                <div className="h-3 w-16 rounded-full bg-neutral-800/70 animate-pulse" />
               </li>
             ))
           : images.map((img) => {
