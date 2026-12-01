@@ -2,6 +2,7 @@
 
 export default function BgThumbnail({ image, active, onSelect }) {
   const filename = image.split("/").pop();
+  
   return (
     <button
       type="button"
