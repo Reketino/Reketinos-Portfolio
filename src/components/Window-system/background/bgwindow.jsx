@@ -96,7 +96,6 @@ export default function BgWindow({ onClose }) {
         </button>
       </header>
 
-      {/* Thumbnail used here */}
       <ul className="relative grid grid-cols-3 gap-4 z-10">
         {loading
           ? Array.from({ length: 6 }).map((_, index) => (
