@@ -10,7 +10,6 @@ export default function BgWindow({ onClose }) {
   const [images, setImages] = useState([]);
   const [loading, setLoading] = useState(true);
 
-  // Collecting backgrounds using API
   useEffect(() => {
     async function loadBackgrounds() {
       try {
