@@ -97,7 +97,7 @@ export default function BgThumbnail({ image, active, onSelect }) {
           `}
           title={filename}
           >
-
+            {filename}
           </figcaption>
       </figure>
     </button>
