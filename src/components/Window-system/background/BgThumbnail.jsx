@@ -50,8 +50,11 @@ export default function BgThumbnail({ image, active, onSelect }) {
                 `
                 }
                 `}
+                >
+                
           style={{ backgroundImage: `url(${image})` }}
-        />
+          </div>
+        
 
         {active && (
           <span
