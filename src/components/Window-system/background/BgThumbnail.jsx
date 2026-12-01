@@ -29,13 +29,14 @@ export default function BgThumbnail({ image, active, onSelect }) {
       <figure className="flex flex-col items-center gap-1.5">
         <div
           className={`
-                w-20 h-20 rounded-xl
-                bg-cover bg-center 
-                border 
-                ${
-                  active
-                    ? "border-green-400 ring-2 ring-green-400/40"
-                    : "border-white/30"
+
+            w-20 h-20 rounded-xl
+            bg-cover bg-center 
+            border 
+            ${
+              active
+                ? "border-green-400 ring-2 ring-green-400/40"
+                : "border-white/30"
                 }
                 `}
           style={{ backgroundImage: `url(${image})` }}
