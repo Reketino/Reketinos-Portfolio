@@ -42,7 +42,12 @@ export default function BgThumbnail({ image, active, onSelect }) {
                 ring-2 ring-green-400/50
                 shadow-lg shadow-green-500/20
                 `
-                : "border-white/30"
+                : `
+                border-white/10
+                group-hover:border-white/30
+                group-hover:shadow-xl
+                group-hover:shadow-black/40
+                `
                 }
                 `}
           style={{ backgroundImage: `url(${image})` }}
