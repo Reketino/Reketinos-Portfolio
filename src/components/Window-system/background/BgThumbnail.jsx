@@ -34,7 +34,7 @@ export default function BgThumbnail({ image, active, onSelect }) {
             overflow-hidden
             rounded-xl
             border 
-            
+            transition-all duration-300 ease-out
             ${
               active
                 ? "border-green-400 ring-2 ring-green-400/40"
