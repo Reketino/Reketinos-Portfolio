@@ -95,6 +95,7 @@ export default function BgThumbnail({ image, active, onSelect }) {
               : "text-neutral-400 group-hover:text-neutral-100"
             }
           `}
+          title={filename}
           >
 
           </figcaption>
