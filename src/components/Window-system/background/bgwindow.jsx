@@ -38,7 +38,7 @@ export default function BgWindow({ onClose }) {
         -translate-x-1/2 -translate-y-1/2
      
         w-[90%] max-w-md 
-        p-6 z-10
+        p-7 z-10
 
         rounded-2xl
       bg-neutral-950/85
