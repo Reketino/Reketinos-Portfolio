@@ -37,7 +37,11 @@ export default function BgThumbnail({ image, active, onSelect }) {
             transition-all duration-300 ease-out
             ${
               active
-                ? "border-green-400 ring-2 ring-green-400/40"
+                ? `
+                border-green-400
+                ring-2 ring-green-400/50
+                shadow-lg shadow-green-500/20
+                `
                 : "border-white/30"
                 }
                 `}
