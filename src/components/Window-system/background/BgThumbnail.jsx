@@ -18,7 +18,13 @@ export default function BgThumbnail({ image, active, onSelect }) {
           : "cursor-pointer hover:-translate-y-1 active:scale-[0.97]"
         
         }
-        `}
+
+        focus-visible:outline-none
+        focus-visible:ring-2
+        focus-visible:ring-amber-400/50
+        focus-visible:ring-offset-2
+        focus-visible:ring-offset-neutral-950
+      `}
     >
       <figure
         className="
