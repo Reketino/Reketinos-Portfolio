@@ -8,7 +8,7 @@ export default function BgThumbnail({ image, active, onSelect }) {
       type="button"
       disabled={active}
       onClick={onSelect}
-      aria-label={`Select bacground ${filename}`}
+      aria-label={`Select background ${filename}`}
       className={`
         group
         flex flex-col items-center  
