@@ -96,7 +96,7 @@ export default function BgWindow({ onClose }) {
         </button>
       </header>
 
-      <ul className="relative grid grid-cols-3 gap-4 z-10">
+      <ul className="relative grid grid-cols-3 gap-x-6 gap-y-6 z-10">
         {loading
           ? Array.from({ length: 6 }).map((_, index) => (
               <li key={index} className="flex flex-col items-center gap-2">
