@@ -26,13 +26,7 @@ export default function BgThumbnail({ image, active, onSelect }) {
         focus-visible:ring-offset-neutral-950
       `}
     >
-      <figure
-        className="
-              relative
-              flex flex-col 
-              items-center
-              "
-      >
+      <figure className="flex flex-col items-center gap-1.5">
         <div
           className={`
                 w-20 h-20 rounded-xl
