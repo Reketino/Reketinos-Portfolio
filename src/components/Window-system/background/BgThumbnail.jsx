@@ -82,13 +82,22 @@ export default function BgThumbnail({ image, active, onSelect }) {
             )}
           </div>
 
-        <figcaption
-          className="
-                text-xs text-white mt-1 text-center
-                "
-        >
-          {image.split("/").pop()}
-        </figcaption>
+          <figcaption className={`
+            max-w-20
+            text-center
+            text-[11px]
+            leading-tight
+            font-medium
+            truncate
+            transition-colors duration-200
+            ${active
+              ? "text-green-300"
+              : "text-neutral-400 group-hover:text-neutral-100"
+            }
+          `}
+          >
+
+          </figcaption>
       </figure>
     </button>
   );
