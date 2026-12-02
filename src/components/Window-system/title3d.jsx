@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 
 export default function Title3d({ text = "Reketino`s Portfolio" }) {
   return (
-    <main
+    <header
       className="
     relative flex 
     items-center justify-center 
@@ -69,6 +69,6 @@ export default function Title3d({ text = "Reketino`s Portfolio" }) {
           }}
         />
       </section>
-    </main>
+    </header>
   );
 }
