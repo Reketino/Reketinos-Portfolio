@@ -8,7 +8,7 @@ export default function Title3d({ text = "Reketino`s Portfolio" }) {
       className="
     relative flex 
     items-center justify-center 
-    perspective-[1000px]
+    perspective-[1000px] isolate
     "
     >
       <motion.h1
