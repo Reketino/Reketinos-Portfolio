@@ -47,7 +47,7 @@ export default function Title3d({ text = "Reketino’s Portfolio" }) {
         initial={{ opacity: 0, y: 25, rotateX: 25, filter: "blur(8px)" }}
         animate={{ opacity: 1, y: 0, rotateX: 0, filter: "blur(0px)" }}
         transition={{ duration: 1.6, ease: [0.22, 1, 0.36, 1] }}
-        whileHover={{ scale: 1.05, rotateY: 5, rotateX: -2 }}
+        whileHover={{ scale: 1.05, rotateY: 5, rotateX: -2, transition: { duration: 0.4 } }}
         className="
           relative z-10 mt-6
           text-5xl md:text-7xl
