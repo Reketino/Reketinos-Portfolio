@@ -65,7 +65,6 @@ export default function Title3d({ text = "Reketino`s Portfolio" }) {
           0 4px 15px rgba(255,140,40,0.15),
           0 0 40px rgba(255,180,80,0.1)
           `,
-          filter: "blur(0.3px)",
           transformStyle: "preserve-3d",
         }}
       >
