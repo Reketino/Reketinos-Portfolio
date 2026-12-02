@@ -70,31 +70,6 @@ export default function Title3d({ text = "Reketino`s Portfolio" }) {
       >
         {text}
       </motion.h1>
-
-      <section
-        className="
-      absolut inset-0 flex  
-      items-center justify-center
-      "
-      >
-        <motion.div
-          className="
-          w-[60%] h-[30%] rounded-full blur-3xl 
-          bg-graditent-to-t from-orange-500/20 
-          via-amber-400/15 to-yellow-200/10
-          "
-          animate={{
-            opacity: [0.25, 0.45, 0.25],
-            scale: [1, 1.05, 1],
-            rotate: [0, 2, -2, 0],
-          }}
-          transition={{
-            duration: 10,
-            repeat: Infinity,
-            ease: "easeInOut",
-          }}
-        />
-      </section>
     </header>
   );
 }
