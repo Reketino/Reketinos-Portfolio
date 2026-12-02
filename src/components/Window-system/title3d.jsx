@@ -41,7 +41,6 @@ export default function Title3d({ text = "Reketino`s Portfolio" }) {
           ease: "easeInOut",
         }}
       />
-
       </motion.div>
       <motion.h1
         initial={{ rotateX: 30, opacity: 0, y: 50 }}
