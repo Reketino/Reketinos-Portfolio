@@ -7,13 +7,13 @@ export async function GET(request) {
   if (!steamId || !apiKey) {
     return Response.json(
       { error: "Missing Steam ID or API key" },
-      { status: 400 }
+      { status: 400 },
     );
   }
 
   try {
     const res = await fetch(
-      `https://api.steampowered.com/ISteamUser/GetPlayerSummaries/v2/?key=${apiKey}&steamids=${steamId}`
+      `https://api.steampowered.com/ISteamUser/GetPlayerSummaries/v2/?key=${apiKey}&steamids=${steamId}`,
     );
 
     const data = await res.json();
@@ -23,7 +23,7 @@ export async function GET(request) {
     console.error("Steam API error:", err);
     return Response.json(
       { error: "Failed to fetch Steam data " },
-      { status: 500 }
+      { status: 500 },
     );
   }
 }
