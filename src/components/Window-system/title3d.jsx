@@ -21,6 +21,11 @@ export default function Title3d({ text = "Reketino`s Portfolio" }) {
           via-amber-400/15
           to-yellow-200/10
         "
+        animate={{
+          opacity: [0.25, 0.45, 0.25],
+          scale: [1, 1.08, 1],
+        }}
+        
       >
 
       </motion.div>
