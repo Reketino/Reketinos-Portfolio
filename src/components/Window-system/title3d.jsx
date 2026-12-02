@@ -49,9 +49,13 @@ export default function Title3d({ text = "Reketino`s Portfolio" }) {
         transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
         whileHover={{ scale: 1.05, rotateY: 5, rotateX: -2 }}
         className="
-        text-5xl md:text-7xl 
-        font-extrabold text-center 
-        select-none tracking-tight mt-6
+          relative z-10 mt-6
+          text-5xl md:text-7xl
+          font-extrabold text-center
+          tracking-tight
+          select-none
+          cursor-default
+          transform-gpu
         "
         style={{
           color: "rgba(255,220,180,0.9)",
