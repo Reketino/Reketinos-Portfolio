@@ -1,5 +1,5 @@
 "use client";
-import React from "react";
+
 import { motion } from "framer-motion";
 
 export default function Title3d({ text = "Reketino`s Portfolio" }) {
