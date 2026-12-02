@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 
-export default function Title3d({ text = "Reketino`s Portfolio" }) {
+export default function Title3d({ text = "Reketino’s Portfolio" }) {
   return (
     <header
       className="
