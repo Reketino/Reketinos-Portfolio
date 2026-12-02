@@ -25,8 +25,12 @@ export default function Title3d({ text = "Reketino`s Portfolio" }) {
           opacity: [0.25, 0.45, 0.25],
           scale: [1, 1.08, 1],
         }}
-        
-      >
+        transition={{
+          duration: 8,
+          repeat: Infinity,
+          ease: "easeInOut",
+        }}
+      />
 
       </motion.div>
       <motion.h1
