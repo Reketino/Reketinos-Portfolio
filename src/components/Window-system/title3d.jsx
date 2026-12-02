@@ -45,7 +45,7 @@ export default function Title3d({ text = "Reketino’s Portfolio" }) {
 
       <motion.h1
         initial={{ opacity: 0, y: 25, rotateX: 25, filter: "blur(8px)" }}
-        animate={{ opacity: 1, y: 0, rotateX: 0 }}
+        animate={{ opacity: 1, y: 0, rotateX: 0, filter: "blur(0px)" }}
         transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
         whileHover={{ scale: 1.05, rotateY: 5, rotateX: -2 }}
         className="
