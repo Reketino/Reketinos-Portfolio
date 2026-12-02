@@ -42,6 +42,7 @@ export default function Title3d({ text = "Reketino`s Portfolio" }) {
         }}
       />
       </motion.div>
+      
       <motion.h1
         initial={{ rotateX: 30, opacity: 0, y: 50 }}
         animate={{ rotateX: 0, opacity: 1, y: 0 }}
