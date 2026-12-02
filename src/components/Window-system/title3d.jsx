@@ -13,9 +13,17 @@ export default function Title3d({ text = "Reketino`s Portfolio" }) {
     >
       <motion.div
         className="
-          w-[60%]
-          
-      "
+          w-[60%] h-[40%]
+          rounded-full blur-3xl
+
+          bg-linear-to-t
+          from-orange-500/20
+          via-amber-400/15
+          to-yellow-200/10
+        "
+      >
+
+      </motion.div>
       <motion.h1
         initial={{ rotateX: 30, opacity: 0, y: 50 }}
         animate={{ rotateX: 0, opacity: 1, y: 0 }}
