@@ -11,6 +11,16 @@ export default function Title3d({ text = "Reketino`s Portfolio" }) {
         perspective-[1000px] isolate
       "
     >
+    <motion.div
+      aria-hidden="true"
+      className="
+        absolute inset-0
+        flex items-center
+        justify-center
+        pointer-events-none
+        -z-10
+      "
+    >
       <motion.div
         className="
           w-[60%] h-[40%]
