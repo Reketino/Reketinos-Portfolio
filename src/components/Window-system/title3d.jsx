@@ -6,11 +6,16 @@ export default function Title3d({ text = "Reketino`s Portfolio" }) {
   return (
     <header
       className="
-    relative flex 
-    items-center justify-center 
-    perspective-[1000px] isolate
-    "
+        relative flex 
+        items-center justify-center 
+        perspective-[1000px] isolate
+      "
     >
+      <motion.div
+        className="
+          w-[60%]
+          
+      "
       <motion.h1
         initial={{ rotateX: 30, opacity: 0, y: 50 }}
         animate={{ rotateX: 0, opacity: 1, y: 0 }}
