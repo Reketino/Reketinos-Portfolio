@@ -11,18 +11,18 @@ export default function Title3d({ text = "Reketino’s Portfolio" }) {
         perspective-[1000px] isolate
       "
     >
-    <motion.div
-      aria-hidden="true"
-      className="
+      <motion.div
+        aria-hidden="true"
+        className="
         absolute inset-0
         flex items-center
         justify-center
         pointer-events-none
         -z-10
       "
-    >
-      <motion.div
-        className="
+      >
+        <motion.div
+          className="
           w-[60%] h-[40%]
           rounded-full blur-3xl
 
@@ -31,23 +31,28 @@ export default function Title3d({ text = "Reketino’s Portfolio" }) {
           via-amber-400/15
           to-yellow-200/10
         "
-        animate={{
-          opacity: [0.25, 0.45, 0.25],
-          scale: [1, 1.08, 1],
-        }}
-        transition={{
-          duration: 8,
-          repeat: Infinity,
-          ease: "easeInOut",
-        }}
-      />
+          animate={{
+            opacity: [0.25, 0.45, 0.25],
+            scale: [1, 1.08, 1],
+          }}
+          transition={{
+            duration: 8,
+            repeat: Infinity,
+            ease: "easeInOut",
+          }}
+        />
       </motion.div>
 
       <motion.h1
         initial={{ opacity: 0, y: 25, rotateX: 25, filter: "blur(8px)" }}
         animate={{ opacity: 1, y: 0, rotateX: 0, filter: "blur(0px)" }}
         transition={{ duration: 1.6, ease: [0.22, 1, 0.36, 1] }}
-        whileHover={{ scale: 1.05, rotateY: 5, rotateX: -2, transition: { duration: 0.4 } }}
+        whileHover={{
+          scale: 1.05,
+          rotateY: 5,
+          rotateX: -2,
+          transition: { duration: 0.4 },
+        }}
         className="
           relative z-10 mt-6
           text-5xl md:text-7xl
