@@ -147,7 +147,6 @@ export default function ResizeWindow({
         {children}
       </div>
 
-      {/* Resize disabled for Flappy Bird */}
       {!disableResize && (
         <>
           {/* Rezise handling/corners */}
