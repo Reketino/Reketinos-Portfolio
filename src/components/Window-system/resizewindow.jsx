@@ -171,7 +171,6 @@ export default function ResizeWindow({
             className="absolute bottom-0 right-0 w-4 h-4 cursor-nwse-resize z-50"
           />
 
-          {/* Resize handling edges */}
           <div
             data-resize
             onPointerDown={(e) => onResizeDown(e, "top")}
