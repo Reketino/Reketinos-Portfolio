@@ -116,7 +116,7 @@ export default function ResizeWindow({
       });
     }
 
-    // Pointer Event
+    
     function up(ev) {
       try {
         ev?.currentTarget?.releasePointerCapture?.(ev.pointerId);
