@@ -149,7 +149,6 @@ export default function ResizeWindow({
 
       {!disableResize && (
         <>
-          {/* Rezise handling/corners */}
           <div
             data-resize
             onPointerDown={(e) => onResizeDown(e, "top-left")}
