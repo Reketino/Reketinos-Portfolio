@@ -65,7 +65,6 @@ export default function ResizeWindow({
     document.addEventListener("pointerup", up);
   }
 
-  // Resizing container down
   function onResizeDown(e, direction) {
     e.stopPropagation();
     e.preventDefault();
