@@ -55,7 +55,6 @@ export default function ResizeWindow({
       });
     }
 
-    // Pointer Event
     function up() {
       document.removeEventListener("pointermove", move);
       document.removeEventListener("pointerup", up);
