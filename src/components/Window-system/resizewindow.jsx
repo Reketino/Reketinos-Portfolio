@@ -78,7 +78,6 @@ export default function ResizeWindow({
     const initX = pos.x;
     const initY = pos.y;
 
-    // Container movement
     function move(ev) {
       const dx = ev.clientX - startX0;
       const dy = ev.clientY - startY0;
