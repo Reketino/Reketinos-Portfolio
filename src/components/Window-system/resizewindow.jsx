@@ -12,7 +12,6 @@ const SAFE_TOP = 0; // Header / taskbar
 const SAFE_RIGHT = 0; // Air around container
 const SAFE_BOTTOM = 0;
 
-// Width & Height when opening component
 export default function ResizeWindow({
   id,
   children,
