@@ -9,7 +9,7 @@ const MIN_H = 200;
 // Air around container
 const SAFE_LEFT = 0; //Sidebar width
 const SAFE_TOP = 0; // Header / taskbar
-const SAFE_RIGHT = 0; // Air around container
+const SAFE_RIGHT = 0; 
 const SAFE_BOTTOM = 0;
 
 export default function ResizeWindow({
