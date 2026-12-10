@@ -26,7 +26,6 @@ export default function ResizeWindow({
   const [size, setSize] = useState({ w: width, h: height });
   const [isResizing, setIsResizing] = useState(false);
 
-  // Logic behind dragging container around
   function onDrag(e) {
     if (isResizing) return;
     if (!e.target.closest("[data-drag-handle]")) return;
