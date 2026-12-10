@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 
-// Min Width & Height
 const MIN_W = 800;
 const MIN_H = 200;
 
