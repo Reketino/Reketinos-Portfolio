@@ -6,7 +6,6 @@ import { useState } from "react";
 const MIN_W = 800;
 const MIN_H = 200;
 
-// Air around container
 const SAFE_LEFT = 0; 
 const SAFE_TOP = 0; 
 const SAFE_RIGHT = 0; 
