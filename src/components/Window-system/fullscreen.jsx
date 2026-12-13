@@ -71,7 +71,6 @@ export default function Fullscreen({
     return () => window.removeEventListener("resize", recalc);
   }, [isFullscreen, isMobile, isReady]);
 
-  // No rendering before client-only values / window values is available
   if (!isReady) return null;
 
   const WindowContent = (
