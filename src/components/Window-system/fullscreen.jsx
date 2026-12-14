@@ -47,7 +47,7 @@ export default function Fullscreen({
     ? window.innerHeight
     : Math.min(900, Math.round(window.innerHeight * 0.7));
 
-  // Position recalculated on resize(applies only to desktop)
+    
   useEffect(() => {
     if (isFullscreen) return;
 
@@ -71,7 +71,6 @@ export default function Fullscreen({
     return () => window.removeEventListener("resize", recalc);
   }, [isFullscreen, isMobile, isReady]);
 
-  // No rendering before client-only values / window values is available
   if (!isReady) return null;
 
   const WindowContent = (
