@@ -27,7 +27,6 @@ export default function Fullscreen({
     }
   }, []);
 
-  // Window position standard (mobile & desktop)
   const initialPos = isMobile
     ? { x: 10, y: 60 }
     : typeof window !== "undefined"
