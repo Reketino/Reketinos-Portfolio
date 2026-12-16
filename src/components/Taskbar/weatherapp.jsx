@@ -39,7 +39,6 @@ export default function WeatherApp() {
     );
   }
 
-  // Weathericons & temp in navbar
   return (
     <main className="flex items-center gap-1 px-3 text-sm">
       <span>{Math.round(weather.temperature)}°</span>
