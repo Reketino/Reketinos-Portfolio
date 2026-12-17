@@ -19,7 +19,6 @@ export default function Fullscreen({
 
   const isGame = title === "Flappy Bird";
 
-  // Mobile detection once mounted
   useEffect(() => {
     if (typeof window !== "undefined") {
       setIsMobile(window.innerWidth < 768);
