@@ -32,7 +32,6 @@ export default function Contact() {
           Get In Touch With Me
         </h1>
 
-        {/* CONTACT SECTION */}
         <section className="grid grid-cols-2 gap-4">
           {/* TELEPHONE */}
           <a
