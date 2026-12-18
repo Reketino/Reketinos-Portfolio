@@ -4,7 +4,6 @@ import { React, useEffect, useState } from "react";
 export default function WeatherApp() {
   const [weather, setWeather] = useState(null);
 
-  // Collecting location from user
   useEffect(() => {
     if ("geolocation" in navigator) {
       navigator.geolocation.getCurrentPosition(async (pos) => {
@@ -22,7 +21,6 @@ export default function WeatherApp() {
     }
   }, []);
 
-  // Error message if data fetch failed
   if (!weather)
     return (
       <div className="px-3 text-xs text-red-300">
