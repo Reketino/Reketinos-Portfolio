@@ -30,7 +30,6 @@ export default function WeatherApp() {
       </div>
     );
 
-  // Error message if no coordinates
   if (weather?.error) {
     return (
       <div className="px-3 text-xs opacity-70">
