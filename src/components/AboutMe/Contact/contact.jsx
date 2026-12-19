@@ -33,7 +33,6 @@ export default function Contact() {
         </h1>
 
         <section className="grid grid-cols-2 gap-4">
-          {/* TELEPHONE */}
           <a
             href="tel:+4798666484"
             className="flex flex-col items-center p-4 rounded-xl bg bg-neutral-900/40
