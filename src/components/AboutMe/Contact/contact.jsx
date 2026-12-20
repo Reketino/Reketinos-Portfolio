@@ -43,7 +43,6 @@ export default function Contact() {
             <span>Call Me</span>
           </a>
 
-          {/* EMAIL */}
           <a
             href="mailto:bjornevensk8@gmail.com"
             target="_blank"
