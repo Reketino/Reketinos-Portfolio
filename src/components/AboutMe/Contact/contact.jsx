@@ -56,7 +56,6 @@ export default function Contact() {
             <span>Email</span>
           </a>
 
-          {/* GITHUB */}
           <a
             href="https://github.com/Reketino"
             target="_blank"
