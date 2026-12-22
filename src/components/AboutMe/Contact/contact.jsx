@@ -69,7 +69,6 @@ export default function Contact() {
             <span>Github</span>
           </a>
 
-          {/* LINKEDIN */}
           <a
             href="https://www.linkedin.com/in/beareven/"
             target="_blank"
