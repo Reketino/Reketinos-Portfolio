@@ -14,12 +14,12 @@ export default function Title3d({ text = "Reketino’s Portfolio" }) {
       <motion.div
         aria-hidden="true"
         className="
-        absolute inset-0
-        flex items-center
-        justify-center
-        pointer-events-none
-        -z-10
-      "
+          absolute inset-0
+          flex items-center
+          justify-center
+          pointer-events-none
+          -z-10
+        "
       >
         <motion.div
           className="
