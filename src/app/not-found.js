@@ -1,6 +1,8 @@
 "use client";
 import { useCallback, useEffect, useRef, useState } from "react";
 
+const HIGH_SCORE_KEY = "bear_highscore";
+
 export default function NotFound() {
   const [bearX, setbearX] = useState(150);
   const bearXRef = useRef(150);
