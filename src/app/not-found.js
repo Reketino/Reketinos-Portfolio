@@ -2,6 +2,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 
 const HIGH_SCORE_KEY = "bear_highscore";
+const GAME_WIDTH = 350;
 
 export default function NotFound() {
   const [bearX, setbearX] = useState(150);
