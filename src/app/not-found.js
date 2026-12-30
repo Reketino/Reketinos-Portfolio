@@ -6,6 +6,7 @@ const GAME_WIDTH = 350;
 const GAME_HEIGHT = 400;
 const BEAR_WIDTH = 100;
 const BEAR_HEIGHT = 100;
+const BUG_SIZE = 60;
 
 export default function NotFound() {
   const [bearX, setbearX] = useState(150);
