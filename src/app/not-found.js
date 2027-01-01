@@ -7,6 +7,8 @@ const GAME_HEIGHT = 400;
 const BEAR_WIDTH = 100;
 const BEAR_HEIGHT = 100;
 const BUG_SIZE = 60;
+const MAX_BEAR_X = 300;
+const SPAWN_INTERVAL = 700;
 
 export default function NotFound() {
   const [bearX, setbearX] = useState(150);
